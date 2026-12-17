@@ -13,7 +13,7 @@ profile:
     <p>501 E. Daniel Street</p>
     <p>Champaign, IL 61820</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
