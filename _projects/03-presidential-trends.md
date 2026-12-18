@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Exploring Presidential Trends Over Time"
-description: "An interactive historical narrative about how the backgrounds and characteristics of U.S. presidents have changed."
-img: assets/img/projects/presidential-trends-cover.png
+title: Exploring Presidential Trends Over Time
+description: An interactive historical narrative about how the backgrounds and characteristics of U.S. presidents have changed.
+img: 
 importance: 3
-category: visualization
+category: work
+related_publications: false
 ---
-
 ## Overview
 
 This interactive narrative explores how the backgrounds and characteristics of U.S. presidents have changed across six historical eras, from the Founding Generation to the present. It uses presidential biographies and historical context to examine what a typical president looked like in different periods and how individual presidents compared with their contemporaries.
