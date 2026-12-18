@@ -1,10 +1,11 @@
 ---
 layout: page
-title: "The Gender Gap in Congressional Speech Topics"
-description: "A comparative graphic examining differences in the policy topics discussed by women and men in Congress, 1995–2022."
-img: assets/img/projects/gender-gap-congressional-speech-cover.png
+title: The Gender Gap in Congressional Speech Topics
+description: A comparative graphic examining differences in the policy topics discussed by women and men in Congress, 1995–2022.
+img: 
 importance: 4
-category: visualization
+category: work
+related_publications: false
 ---
 
 ## Overview
