@@ -1,10 +1,11 @@
 ---
 layout: page
-title: "Immigration Framing in News Chyrons"
-description: "A data-driven investigation of how cable news networks frame immigration."
-img: assets/img/projects/immigration-news-chyrons-cover.png
+title: Immigration Framing in News Chyrons
+description: A data-driven investigation of how cable news networks frame immigration.
+img: 
 importance: 2
-category: visualization
+category: work
+related_publications: false
 ---
 
 ## Overview
