@@ -1,10 +1,11 @@
 ---
 layout: page
-title: "Citation Network Analysis"
-description: "Mapping scholarly citation relationships across disciplines before, during, and after the COVID-19 pandemic."
-img: assets/img/projects/citation-network-analysis-cover.png
+title: Citation Network Analysis
+description: Connecting large-scale scholarly citation relationships across disciplines before, during, and after the COVID-19 pandemic.
+img: 
 importance: 7
-category: visualization
+category: work
+related_publications: false
 ---
 
 ## Overview
