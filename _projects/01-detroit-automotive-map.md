@@ -1,10 +1,11 @@
 ---
 layout: page
-title: "Detroit's Automotive Industry"
-description: "Redesigning an interactive map of Detroit's automotive industry."
-img: assets/img/projects/detroit-automotive-map-cover.png
+title: United States Automotive Industry
+description: Redesigning an interactive map of the U.S. automotive industry.
+img: 
 importance: 1
-category: visualization
+category: work
+related_publications: true
 ---
 
 ## Overview
