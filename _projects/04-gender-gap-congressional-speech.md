@@ -2,7 +2,7 @@
 layout: page
 title: The Gender Gap in Congressional Speech Topics
 description: A comparative graphic examining differences in the policy topics discussed by women and men in Congress, 1995–2022.
-img: 
+img: /assets/img/congressional-gap.png
 importance: 4
 category: work
 related_publications: false
@@ -15,7 +15,7 @@ This graphic examines differences in the topics discussed by women and men in co
 The visualization covers civil rights, health care, education, gun policy, immigration, the economy, infrastructure, climate and the environment, national security, and budget and spending.
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/congressional-gap.png' | relative_url }}" alt="Diverging bar chart comparing the share of congressional speeches devoted to ten policy topics by women and men from 1995 to 2022" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/congressional-gap.png' | relative_url }}" alt="Diverging bar chart comparing the share of congressional speeches devoted to ten policy topics by women and men from 1995 to 2022" loading="lazy">
   <figcaption class="figure-caption">Difference between the share of women's and men's congressional speeches devoted to each topic, 1995–2022.</figcaption>
 </figure>
 
