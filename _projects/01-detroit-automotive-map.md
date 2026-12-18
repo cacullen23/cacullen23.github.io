@@ -2,7 +2,7 @@
 layout: page
 title: United States Automotive Industry
 description: Redesigning an interactive map of the U.S. automotive industry.
-img: 
+img: /assets/img/automotive-spike.jpeg
 importance: 1
 category: work
 related_publications: false
@@ -17,20 +17,20 @@ The images below show the original map and two visualization approaches develope
 ## Map redesign
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/automotive-before.jpeg' | relative_url }}" alt="Original Detroit automotive industry map before the redesign" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/automotive-before.jpeg' | relative_url }}" alt="Original Detroit automotive industry map before the redesign" loading="lazy">
   <figcaption class="figure-caption">The original map, before the redesign.</figcaption>
 </figure>
 
 <div class="row">
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/automotive-bubble.jpeg' | relative_url }}" alt="Bubble-based view of Detroit automotive industry data" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/automotive-bubble.jpeg' | relative_url }}" alt="Bubble-based view of Detroit automotive industry data" loading="lazy">
       <figcaption class="figure-caption">Bubble-based visualization approach.</figcaption>
     </figure>
   </div>
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/automotive-spike.jpeg' | relative_url }}" alt="Spike-based view of Detroit automotive industry data" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/automotive-spike.jpeg' | relative_url }}" alt="Spike-based view of Detroit automotive industry data" loading="lazy">
       <figcaption class="figure-caption">Spike-based visualization approach.</figcaption>
     </figure>
   </div>
