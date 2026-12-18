@@ -10,15 +10,20 @@ related_publications: false
 
 ## Overview
 
-This visualization compares the share of congressional speeches by women and men devoted to ten policy topics between 1995 and 2022. Topics include civil rights, health care, education, gun policy, immigration, the economy, infrastructure, climate and the environment, national security, and budget and spending.
+This graphic examines differences in the topics discussed by women and men in congressional speeches from 1995 to 2022. Rather than comparing raw counts, it compares the share of each group's speeches devoted to ten policy topics, making it possible to see which subjects occupy a larger part of each group's overall speech activity.
 
-## The graphic
+The visualization covers civil rights, health care, education, gun policy, immigration, the economy, infrastructure, climate and the environment, national security, and budget and spending.
 
-A comparative chart shows the difference between the proportion of women's speeches and men's speeches devoted to each topic, making it possible to see where the distribution of attention differs across policy areas.
+<figure class="figure">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/congressional-gap.png' | relative_url }}" alt="Diverging bar chart comparing the share of congressional speeches devoted to ten policy topics by women and men from 1995 to 2022" loading="lazy">
+  <figcaption class="figure-caption">Difference between the share of women's and men's congressional speeches devoted to each topic, 1995–2022.</figcaption>
+</figure>
 
-## Project focus
+## Reading the graphic
 
-The goal was to make differences in legislative speech topics visible in a compact, directly comparable graphic.
+The chart makes visible where the distribution of attention differs across the two groups. Civil rights shows one of the largest differences in favor of women's speeches, while budget and spending shows one of the largest differences in favor of men's speeches. The remaining topics show smaller gaps.
 
-<!-- Add the original chart image here. -->
-<!-- Add the data source, course/context, year completed, and visualization tool when confirmed. -->
+## Data and approach
+
+I used congressional speech data covering 1995–2022 and categorized speeches across ten policy topics using topic-specific keyword lists. For each topic, I compared the proportion of women's speeches with the proportion of men's speeches devoted to that subject. The resulting graphic focuses on differences in topic share rather than the total number of speeches delivered by each group.
+
