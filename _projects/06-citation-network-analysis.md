@@ -4,7 +4,7 @@ title: Citation Network Analysis
 description: Connecting large-scale scholarly citation relationships across disciplines before, during, and after the COVID-19 pandemic.
 img: /assets/img/network-medicine.png
 importance: 6
-category: work
+category: 
 related_publications: false
 ---
 
