@@ -2,7 +2,7 @@
 layout: page
 title: Citation Network Analysis
 description: Connecting large-scale scholarly citation relationships across disciplines before, during, and after the COVID-19 pandemic.
-img: 
+img: /assets/img/network-medicine.png
 importance: 6
 category: work
 related_publications: false
@@ -17,13 +17,13 @@ The network views make it possible to examine both the broader structure of conn
 <div class="row">
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/network-fields.png' | relative_url }}" alt="Citation network visualization across academic fields" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/network-fields.png' | relative_url }}" alt="Citation network visualization across academic fields" loading="lazy">
       <figcaption class="figure-caption">Citation network across research fields.</figcaption>
     </figure>
   </div>
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/network-medicine.png' | relative_url }}" alt="Citation network visualization focused on Medicine" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/network-medicine.png' | relative_url }}" alt="Citation network visualization focused on Medicine" loading="lazy">
       <figcaption class="figure-caption">A closer look at the Medicine network.</figcaption>
     </figure>
   </div>
