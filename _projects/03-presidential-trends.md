@@ -2,7 +2,7 @@
 layout: page
 title: Exploring Presidential Trends Over Time
 description: An interactive historical narrative about how the backgrounds and characteristics of U.S. presidents have changed.
-img: /assets/img/presidential-trends.png
+img: /assets/img/presidential-bar.png
 importance: 3
 category: work
 related_publications: false
@@ -21,25 +21,25 @@ The narrative combines historical context with data visualizations that let read
 </figure>
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/presidential-bar.png' | relative_url }}" alt="Bar chart comparing the share of presidents with military experience across historical eras" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/presidential-bar.png' | relative_url }}" alt="Bar chart comparing the share of presidents with military experience across historical eras" loading="lazy">
   <figcaption class="figure-caption">The share of presidents with military experience across eras.</figcaption>
 </figure>
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/presidential-dwight.png' | relative_url }}" alt="Presidential profile graphic focused on Dwight D. Eisenhower" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/imgs/presidential-dwight.png' | relative_url }}" alt="Presidential profile graphic focused on Dwight D. Eisenhower" loading="lazy">
   <figcaption class="figure-caption">An individual presidential profile: Dwight D. Eisenhower.</figcaption>
 </figure>
 
 <div class="row">
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/presidential-radar-combined.png' | relative_url }}" alt="Combined radar chart comparing presidential characteristics" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/presidential-radar-combined.png' | relative_url }}" alt="Combined radar chart comparing presidential characteristics" loading="lazy">
       <figcaption class="figure-caption">Comparing presidential characteristics in a combined radar-chart view.</figcaption>
     </figure>
   </div>
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/presidential-radar-separate.png' | relative_url }}" alt="Separate radar charts comparing individual presidents with era profiles" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/presidential-radar-separate.png' | relative_url }}" alt="Separate radar charts comparing individual presidents with era profiles" loading="lazy">
       <figcaption class="figure-caption">Individual radar-chart comparisons with typical era profiles.</figcaption>
     </figure>
   </div>
