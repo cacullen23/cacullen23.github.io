@@ -2,7 +2,7 @@
 layout: page
 title: Immigration Framing in News Chyrons
 description: A data-driven investigation of how cable news networks frame immigration.
-img: 
+img: /assets/img/immigration-crime.png
 importance: 2
 category: work
 related_publications: false
@@ -21,30 +21,30 @@ We collected chyron text using optical character recognition (OCR), identified i
 ## Selected graphics
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/immigration-total-chyrons.png' | relative_url }}" alt="Visualization of immigration-related news chyron volume across networks" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-total-chyrons.png' | relative_url }}" alt="Visualization of immigration-related news chyron volume across networks" loading="lazy">
   <figcaption class="figure-caption">Immigration-related chyron volume across the networks and study period.</figcaption>
 </figure>
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/immigration-crime.png' | relative_url }}" alt="Visualization comparing crime-related framing of immigration in cable news" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-crime.png' | relative_url }}" alt="Visualization comparing crime-related framing of immigration in cable news" loading="lazy">
   <figcaption class="figure-caption">Crime-related framing over time and across networks.</figcaption>
 </figure>
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/immigration-framing-radar.png' | relative_url }}" alt="Radar chart comparing immigration framing profiles across news networks" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-framing-radar.png' | relative_url }}" alt="Radar chart comparing immigration framing profiles across news networks" loading="lazy">
   <figcaption class="figure-caption">Comparing framing profiles across Fox News, CNN, and MSNOW.</figcaption>
 </figure>
 
 <div class="row">
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/immigration-el-salvador' | relative_url }}" alt="Country-specific immigration chyron analysis focused on El Salvador" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-el-salvador' | relative_url }}" alt="Country-specific immigration chyron analysis focused on El Salvador" loading="lazy">
       <figcaption class="figure-caption">Country-specific coverage: El Salvador.</figcaption>
     </figure>
   </div>
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/immigration-poland' | relative_url }}" alt="Country-specific immigration chyron analysis focused on Poland" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-poland' | relative_url }}" alt="Country-specific immigration chyron analysis focused on Poland" loading="lazy">
       <figcaption class="figure-caption">Country-specific coverage: Poland.</figcaption>
     </figure>
   </div>
