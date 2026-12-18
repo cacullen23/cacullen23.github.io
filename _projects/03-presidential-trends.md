@@ -2,7 +2,7 @@
 layout: page
 title: Exploring Presidential Trends Over Time
 description: An interactive historical narrative about how the backgrounds and characteristics of U.S. presidents have changed.
-img: 
+img: /assets/img/presidential-trends.png
 importance: 3
 category: work
 related_publications: false
@@ -16,7 +16,7 @@ The narrative combines historical context with data visualizations that let read
 ## Selected graphics
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/presidential-trends.png' | relative_url }}" alt="Overview graphic from an interactive narrative about U.S. presidential trends" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/presidential-trends.png' | relative_url }}" alt="Overview graphic from an interactive narrative about U.S. presidential trends" loading="lazy">
   <figcaption class="figure-caption">An overview of presidential trends across historical periods.</figcaption>
 </figure>
 
