@@ -5,7 +5,7 @@ description: Redesigning an interactive map of the U.S. automotive industry.
 img: 
 importance: 1
 category: work
-related_publications: true
+related_publications: false
 ---
 
 ## Overview
