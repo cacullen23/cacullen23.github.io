@@ -1,10 +1,11 @@
 ---
 layout: page
-title: "Understanding the Costs of Open Access"
-description: "Visualizing publication trends, article processing charges, and estimated institutional savings."
-img: assets/img/projects/open-access-publishing-costs-cover.png
+title: Understanding the Costs of Open Access
+description: Visualizing publication trends, article processing charges, and estimated institutional savings.
+img: 
 importance: 6
-category: visualization
+category: work
+related_publications: false
 ---
 
 ## Overview
