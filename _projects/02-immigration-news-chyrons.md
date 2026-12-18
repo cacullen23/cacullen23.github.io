@@ -73,32 +73,32 @@ victims and exclusion (deportation).
 
 ## Selected graphics
 
-<figure class="figure">
+<figure class="figure d-block text-center mb-4">
   <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-total-chyrons.png' | relative_url }}" alt="Line charts of immigration-related chyron counts per year for CNN, Fox News, and MS NOW, 2018 to early 2026" loading="lazy">
-  <figcaption class="figure-caption">Fox ran the most immigration chyrons. All three networks dipped in 2020 and surged in 2025 (2026 covers only January and February).</figcaption>
+  <figcaption class="figure-caption text-center mt-2">Fox ran the most immigration chyrons. All three networks dipped in 2020 and surged in 2025 (2026 covers only January and February).</figcaption>
 </figure>
 
-<figure class="figure">
+<figure class="figure d-block text-center mb-4">
   <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-crime.png' | relative_url }}" alt="Line chart of crime-framed immigration chyrons per month for CNN, Fox News, and MS NOW, with a data gap in 2021 and a spike in 2025" loading="lazy">
-  <figcaption class="figure-caption">Fox's crime-framed chyrons peaked at about 225 in a single month in spring 2025, far above CNN and MS NOW.</figcaption>
+  <figcaption class="figure-caption text-center mt-2">Fox's crime-framed chyrons peaked at about 225 in a single month in spring 2025, far above CNN and MS NOW.</figcaption>
 </figure>
 
-<figure class="figure">
+<figure class="figure d-block text-center mb-4">
   <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-framing-radar.png' | relative_url }}" alt="Radar charts comparing immigration framing profiles across CNN, Fox News, and MS NOW" loading="lazy">
-  <figcaption class="figure-caption">Fox's profile is dominated by crime and legality. CNN and MS NOW lean toward victims and exclusion.</figcaption>
+  <figcaption class="figure-caption text-center mt-2">Fox's profile is dominated by crime and legality. CNN and MS NOW lean toward victims and exclusion.</figcaption>
 </figure>
 
 <div class="row">
   <div class="col-md-6 mb-3">
-    <figure class="figure">
+    <figure class="figure d-block text-center mb-0">
       <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-el-salvador.png' | relative_url }}" alt="Positive and negative sentiment of immigration chyrons mentioning El Salvador, by network" loading="lazy">
-      <figcaption class="figure-caption">El Salvador is among the countries with the most negative language. [Add the network difference.]</figcaption>
+      <figcaption class="figure-caption text-center mt-2">El Salvador is among the countries with the most negative language. [Add the network difference.]</figcaption>
     </figure>
   </div>
   <div class="col-md-6 mb-3">
-    <figure class="figure">
+    <figure class="figure d-block text-center mb-0">
       <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-poland.png' | relative_url }}" alt="Positive and negative sentiment of immigration chyrons mentioning Poland, by network" loading="lazy">
-      <figcaption class="figure-caption">Poland drew some of the least negative language, but was still not framed positively overall.</figcaption>
+      <figcaption class="figure-caption text-center mt-2">Poland drew some of the least negative language, but was still not framed positively overall.</figcaption>
     </figure>
   </div>
 </div>
