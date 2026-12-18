@@ -4,7 +4,7 @@ title: Mapping Queensborough Public Library Communities
 description: A geospatial analysis of library patron engagement and neighborhood demographics for Queensborough Public Library.
 img: /assets/img/queensborough-computer-map.png
 importance: 5
-category: 
+category: visualizations
 related_publications: false
 ---
 
