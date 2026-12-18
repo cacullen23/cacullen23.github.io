@@ -1,10 +1,11 @@
 ---
 layout: page
-title: "Mapping Library Communities"
-description: "A geospatial analysis of library patron engagement and neighborhood demographics for Queensborough Public Library."
-img: assets/img/projects/queensborough-public-library-cover.png
+title: Mapping Queensborough Public Library Communities
+description: A geospatial analysis of library patron engagement and neighborhood demographics for Queensborough Public Library.
+img: 
 importance: 5
-category: visualization
+category: work
+related_publications: false
 ---
 
 ## Overview
