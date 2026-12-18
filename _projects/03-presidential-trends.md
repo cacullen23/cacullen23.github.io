@@ -4,7 +4,7 @@ title: Exploring Presidential Trends Over Time
 description: An interactive historical narrative about how the backgrounds and characteristics of U.S. presidents have changed.
 img: /assets/img/presidential-bar.png
 importance: 3
-category: 
+category: visualizations
 related_publications: false
 ---
 ## Overview
