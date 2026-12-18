@@ -4,7 +4,7 @@ title: Immigration Framing in News Chyrons
 description: A data-driven investigation of how cable news networks frame immigration.
 img: /assets/img/immigration-crime.png
 importance: 2
-category: 
+category: visualizations
 related_publications: false
 ---
 
