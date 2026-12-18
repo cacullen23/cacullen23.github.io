@@ -2,7 +2,7 @@
 layout: page
 title: Mapping Queensborough Public Library Communities
 description: A geospatial analysis of library patron engagement and neighborhood demographics for Queensborough Public Library.
-img: 
+img: /assets/img/queensborough-computer-map.png
 importance: 5
 category: work
 related_publications: false
@@ -15,7 +15,7 @@ For the SI 405/485 Information Analysis Capstone, I worked with a team of four a
 ## Spatial visualization
 
 <figure class="figure">
-  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/queensborough-computer-map.png' | relative_url }}" alt="Spatial map created for the Queensborough Public Library capstone" loading="lazy">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/queensborough-computer-map.png' | relative_url }}" alt="Spatial map created for the Queensborough Public Library capstone" loading="lazy">
   <figcaption class="figure-caption">Spatial visualization developed for the Queensborough Public Library project.</figcaption>
 </figure>
 
