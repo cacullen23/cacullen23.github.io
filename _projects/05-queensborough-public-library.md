@@ -10,18 +10,19 @@ related_publications: false
 
 ## Overview
 
-For an Information Analysis Capstone, I worked with a team of four and a client from the Queensborough Public Library to examine patron engagement alongside U.S. Census demographic data. The project used spatial analysis to help the library better understand the communities it serves and inform outreach strategies.
+For the SI 405/485 Information Analysis Capstone, I worked with a team of four and a client from the Queensborough Public Library to examine how library patron engagement related to the characteristics of the communities the library serves. We combined patron engagement data with U.S. Census demographic data to identify geographic and community patterns that could inform outreach strategies.
 
-## Data and visualization
+## Spatial visualization
 
-We brought together library patron engagement data and Census demographics, then designed spatial visualizations in ArcGIS to explore geographic and community patterns.
+<figure class="figure">
+  <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/projects/queensborough-computer-map.png' | relative_url }}" alt="Spatial map created for the Queensborough Public Library capstone" loading="lazy">
+  <figcaption class="figure-caption">Spatial visualization developed for the Queensborough Public Library project.</figcaption>
+</figure>
 
 ## My role
 
-Contributed to the data analysis and spatial visualization work and led communication with the library client.
+I contributed to the analysis and design of spatial visualizations in ArcGIS and led communication with the library client. The project required translating data about library use and neighborhood demographics into geographic views that could support practical decisions about community engagement.
 
-## Tools
+## Tools and data
 
-ArcGIS, geospatial analysis, U.S. Census data
-
-<!-- Add approved map screenshots here. Remove or aggregate any patron-level or sensitive information before publishing. -->
+ArcGIS, spatial analysis, library patron engagement data, U.S. Census demographics
