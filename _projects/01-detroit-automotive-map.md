@@ -4,7 +4,7 @@ title: United States Automotive Industry
 description: Redesigning an interactive map of the U.S. automotive industry.
 img: /assets/img/automotive-spike.jpeg
 importance: 1
-category: 
+category: visualizations
 related_publications: false
 ---
 
