@@ -1,21 +1,14 @@
 ---
 layout: page
 title: Immigration Framing in News Chyrons
-description: A data-driven investigation of how cable news networks frame immigration.
-img: /assets/img/immigration-crime.png
+description: How do Fox News, CNN, and MS NOW frame immigration on screen? An analysis of 76,918 immigration-related chyrons, January 2018 to February 2026.
+img: /assets/img/immigration-total-chyrons.png
 importance: 2
 category: visualizations
 related_publications: false
 ---
 
-# Immigration Framing in News Chyrons
-
-**How do Fox News, CNN, and MS NOW frame immigration on screen?**
-An analysis of 76,918 immigration-related chyrons, January 2018 to February 2026.
-
-| | |
 |---|---|
-| **Role** | Data cleaning and preparation, computational analysis, data visualization |
 | **Team** | Carolyn Cullen and Meghan Levitt |
 | **Context** | SI 699 Big Data Analytics Capstone, University of Michigan School of Information (feedback from Dr. Elle O'Brien) |
 | **Recognition** | First place, Democracy and Civic Empowerment, 2026 UMSI Student Project Exposition |
@@ -98,19 +91,14 @@ victims and exclusion (deportation).
 <div class="row">
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-el-salvador' | relative_url }}" alt="Positive and negative sentiment of immigration chyrons mentioning El Salvador, by network" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-el-salvador.png' | relative_url }}" alt="Positive and negative sentiment of immigration chyrons mentioning El Salvador, by network" loading="lazy">
       <figcaption class="figure-caption">El Salvador is among the countries with the most negative language. [Add the network difference.]</figcaption>
     </figure>
   </div>
   <div class="col-md-6 mb-3">
     <figure class="figure">
-      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-poland' | relative_url }}" alt="Positive and negative sentiment of immigration chyrons mentioning Poland, by network" loading="lazy">
+      <img class="img-fluid rounded z-depth-1" src="{{ '/assets/img/immigration-poland.png' | relative_url }}" alt="Positive and negative sentiment of immigration chyrons mentioning Poland, by network" loading="lazy">
       <figcaption class="figure-caption">Poland drew some of the least negative language, but was still not framed positively overall.</figcaption>
     </figure>
   </div>
 </div>
-
-## My contribution
-
-I cleaned and prepared the dataset, built the analysis pipeline, and designed the
-graphics.
